@@ -191,5 +191,3 @@ To develop a connected healthcare platform that brings together web and mobile t
 **Sona Rajendren**
 
 MCA Student | Full Stack Development | AI/ML | Data Analytics
-
----
