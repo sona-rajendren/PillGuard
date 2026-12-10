@@ -1,0 +1,19 @@
+{
+  "name": "pillguard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PillGuard - chronic care remote monitoring & pill compliance tracker (React + Express + MongoDB + Flutter)",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "setup:env": "npm --prefix backend run setup:env",
+    "setup": "npm run install:all && npm run setup:env",
+    "seed": "npm --prefix backend run seed",
+    "seed:reset": "npm --prefix backend run seed -- --reset",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "db": "docker compose up -d mongo"
+  }
+}

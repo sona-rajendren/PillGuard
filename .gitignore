@@ -1,0 +1,32 @@
+# Dependencies & builds
+node_modules/
+frontend/dist/
+
+# Secrets / local settings
+.env
+!.env.example
+
+# Uploaded dose photos (keep the folder, not the files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs & OS / IDE files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/*
+!.vscode/launch.json
+
+# Flutter / Dart (mobile/)
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/android/local.properties
+mobile/android/.gradle/
+mobile/ios/Flutter/Generated.xcconfig
+mobile/ios/Flutter/ephemeral/
+mobile/ios/Pods/
